@@ -1,3 +1,4 @@
+import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { connectDB } from './config/db.js';

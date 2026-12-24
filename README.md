@@ -25,6 +25,18 @@ The React app runs at `http://localhost:5173`; the API runs at `http://localhost
 
 Run `npm run build`, then `npm start`. Express serves the built React application.
 
+## Vercel
+
+Live website: https://nightover.vercel.app
+
+The deployed portfolio demo is frontend-only. Arenas, login, signup and booking
+data are stored in the browser, so the link works without a local server or
+MongoDB setup. Set `VITE_API_MODE=server` during a build to use the Express API.
+
+For the full MongoDB-backed application, set `MONGODB_URI` and `JWT_SECRET` in
+the Vercel project's Environment Variables. The API is served from
+`api/[...path].mjs`, so `/api/*` requests reach the Express application.
+
 ## Database
 
 MongoDB collections are created automatically by Mongoose. `npm run seed` resets and recreates the sample users and courts.
